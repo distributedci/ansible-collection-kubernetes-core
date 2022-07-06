@@ -1,0 +1,8 @@
+Workflow+1: Pierre Blanc <pblanc@redhat.com>
+Code-Review+2: Farid Da Encarnacao <fdaencar@redhat.com>
+Verified+2: Zuul CI <zuul@softwarefactory-project.io>
+Submitted-by: Zuul CI <zuul@softwarefactory-project.io>
+Submitted-at: Wed, 06 Jul 2022 01:57:16 +0000
+Reviewed-on: https://softwarefactory-project.io/r/c/ansible-collection-kubernetes-core/+/25446
+Project: ansible-collection-kubernetes-core
+Branch: refs/heads/master
