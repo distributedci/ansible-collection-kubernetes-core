@@ -1,0 +1,8 @@
+Code-Review+2: Guillaume Vincent <gvincent@redhat.com>
+Verified+2: Zuul CI <zuul@softwarefactory-project.io>
+Workflow+1: Guillaume Vincent <gvincent@redhat.com>
+Submitted-by: Zuul CI <zuul@softwarefactory-project.io>
+Submitted-at: Wed, 01 Nov 2023 19:11:38 +0000
+Reviewed-on: https://softwarefactory-project.io/r/c/ansible-collection-kubernetes-core/+/29993
+Project: ansible-collection-kubernetes-core
+Branch: refs/heads/master
