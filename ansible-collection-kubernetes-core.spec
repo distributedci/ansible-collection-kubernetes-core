@@ -1,14 +1,16 @@
 Name:           ansible-collection-kubernetes-core
 Version:        2.3.2
-Release:        2.VERS%{?dist}
+Release:        3.VERS%{?dist}
 Summary:        Kubernetes Collection for Ansible.
 License:        GPLv3
 URL:            https://galaxy.ansible.com/community/kubernetes
 Source0:        ansible-collection-kubernetes-core-%{version}.tar.gz
 BuildArch:      noarch
 
-Requires:       ansible
-BuildRequires:  (ansible >= 2.9.10 or ansible-core >= 2.11.0)
+BuildRequires:  ansible-packaging
+Requires:       python3-jsonpatch
+Requires:       python3-kubernetes >= 12.0.0
+Requires:       python3-requests-oauthlib
 
 %description
 Kubernetes Collection for Ansible (replace community-kubernetes).
@@ -30,6 +32,10 @@ ansible-galaxy collection install *.tar.gz -p %{buildroot}/%{_datadir}/ansible/c
 %{_datadir}/ansible/collections/ansible_collections/kubernetes/core/
 
 %changelog
+* Mon May 20 2024 Tony Garcia <tonyg@redhat.com> 2.3.2-3
+- Add collection requirements
+- Move to ansible-packaging to auto-generate ansible dependency
+
 * Mon Aug 29 2022 Frederic Lepied <flepied@redhat.com> 2.3.2-2
 - Use ansible-galaxy to build and install
 
