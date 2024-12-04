@@ -1,6 +1,6 @@
 Name:           ansible-collection-kubernetes-core
-Version:        2.3.2
-Release:        3.VERS%{?dist}
+Version:        2.4.2
+Release:        1.VERS%{?dist}
 Summary:        Kubernetes Collection for Ansible.
 License:        GPLv3
 URL:            https://galaxy.ansible.com/community/kubernetes
@@ -32,6 +32,9 @@ ansible-galaxy collection install *.tar.gz -p %{buildroot}/%{_datadir}/ansible/c
 %{_datadir}/ansible/collections/ansible_collections/kubernetes/core/
 
 %changelog
+* Wed Dec 04 2024 Tony Garcia <tonyg@redhat.com> 2.4.2-1
+- New Upstream release
+
 * Mon May 20 2024 Tony Garcia <tonyg@redhat.com> 2.3.2-3
 - Add collection requirements
 - Move to ansible-packaging to auto-generate ansible dependency
