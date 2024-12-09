@@ -85,6 +85,24 @@
       "parentUuid": "28d464a9_d0792d08",
       "revId": "aa4161e501581da1113beb9181d6db0519e340c4",
       "serverId": "6c1dc8ef-8b94-40e4-bd83-c2359d45ecc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "352dd8f2_cadf0cbf",
+        "filename": "galaxy.yml",
+        "patchSetId": 1
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 667
+      },
+      "writtenOn": "2024-12-09T22:44:57Z",
+      "side": 1,
+      "message": "Thanks Manny, the version was not changed in the tag, I see a release change[1] was done but it never got changed to 2.4.2 in those files, I\u0027m doing it manually in this change\n\n[1] https://github.com/ansible-collections/kubernetes.core/pull/691/commits/df54fbb72292c2f4cb2cd76bb018004c094be787",
+      "parentUuid": "a2f57a10_e2f1e5a9",
+      "revId": "aa4161e501581da1113beb9181d6db0519e340c4",
+      "serverId": "6c1dc8ef-8b94-40e4-bd83-c2359d45ecc0"
     }
   ]
 }
