@@ -1,0 +1,72 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b30a5e02_bb95a8e7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 908
+      },
+      "writtenOn": "2024-12-09T21:54:56Z",
+      "side": 1,
+      "message": "LGTM, just a main question regarding 2.4.1 references, thanks.",
+      "revId": "aa4161e501581da1113beb9181d6db0519e340c4",
+      "serverId": "6c1dc8ef-8b94-40e4-bd83-c2359d45ecc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d31be5eb_02a06262",
+        "filename": "Makefile",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 908
+      },
+      "writtenOn": "2024-12-09T21:54:56Z",
+      "side": 1,
+      "message": "same question, why 2.4.1 and not 2.4.2?",
+      "revId": "aa4161e501581da1113beb9181d6db0519e340c4",
+      "serverId": "6c1dc8ef-8b94-40e4-bd83-c2359d45ecc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b4f1cc86_ea6ec599",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 96,
+      "author": {
+        "id": 908
+      },
+      "writtenOn": "2024-12-09T21:54:56Z",
+      "side": 1,
+      "message": "same here, 2.4.1 and not 2.4.2?",
+      "revId": "aa4161e501581da1113beb9181d6db0519e340c4",
+      "serverId": "6c1dc8ef-8b94-40e4-bd83-c2359d45ecc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "28d464a9_d0792d08",
+        "filename": "galaxy.yml",
+        "patchSetId": 1
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 908
+      },
+      "writtenOn": "2024-12-09T21:54:56Z",
+      "side": 1,
+      "message": "just curious why here it shows 2.4.1, is it because it\u0027s the previous version from 2.4.2?",
+      "revId": "aa4161e501581da1113beb9181d6db0519e340c4",
+      "serverId": "6c1dc8ef-8b94-40e4-bd83-c2359d45ecc0"
+    }
+  ]
+}
