@@ -67,6 +67,24 @@
       "message": "just curious why here it shows 2.4.1, is it because it\u0027s the previous version from 2.4.2?",
       "revId": "aa4161e501581da1113beb9181d6db0519e340c4",
       "serverId": "6c1dc8ef-8b94-40e4-bd83-c2359d45ecc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a2f57a10_e2f1e5a9",
+        "filename": "galaxy.yml",
+        "patchSetId": 1
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 667
+      },
+      "writtenOn": "2024-12-09T22:27:27Z",
+      "side": 1,
+      "message": "Thanks for spotting this.\n\nThis is unexpected to me, it should be 2.4.2, but I see is because the galaxy file at that tag still has a reference to 2.4.1:\nhttps://github.com/ansible-collections/kubernetes.core/blob/2.4.2/galaxy.yml#L28\n\nIt makes me think is a mistake in the way the repo was tagged. I\u0027m digging further to see what\u0027s the other tags looking like.",
+      "parentUuid": "28d464a9_d0792d08",
+      "revId": "aa4161e501581da1113beb9181d6db0519e340c4",
+      "serverId": "6c1dc8ef-8b94-40e4-bd83-c2359d45ecc0"
     }
   ]
 }
