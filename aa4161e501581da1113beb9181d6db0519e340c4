@@ -35,6 +35,24 @@
       "serverId": "6c1dc8ef-8b94-40e4-bd83-c2359d45ecc0"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "84b76d52_d52ea57e",
+        "filename": "Makefile",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 667
+      },
+      "writtenOn": "2024-12-10T14:54:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d31be5eb_02a06262",
+      "revId": "aa4161e501581da1113beb9181d6db0519e340c4",
+      "serverId": "6c1dc8ef-8b94-40e4-bd83-c2359d45ecc0"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b4f1cc86_ea6ec599",
@@ -48,6 +66,24 @@
       "writtenOn": "2024-12-09T21:54:56Z",
       "side": 1,
       "message": "same here, 2.4.1 and not 2.4.2?",
+      "revId": "aa4161e501581da1113beb9181d6db0519e340c4",
+      "serverId": "6c1dc8ef-8b94-40e4-bd83-c2359d45ecc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "29aa83ba_6884c969",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 96,
+      "author": {
+        "id": 667
+      },
+      "writtenOn": "2024-12-10T14:54:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b4f1cc86_ea6ec599",
       "revId": "aa4161e501581da1113beb9181d6db0519e340c4",
       "serverId": "6c1dc8ef-8b94-40e4-bd83-c2359d45ecc0"
     },
